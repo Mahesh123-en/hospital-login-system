@@ -1,0 +1,76 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container for login, register, search */
+.login-container, .form-container, .dashboard-container {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  color: #0277bd;
+  margin-bottom: 25px;
+}
+
+/* Labels and Inputs */
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #29b6f6;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  background-color: #0288d1;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #0277bd;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-container, .form-container, .dashboard-container {
+    padding: 20px;
+    margin: 10px;
+  } 
+}
